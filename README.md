@@ -22,4 +22,4 @@ Open `index.html` directly in any modern browser. That's it.
 
 ## License
 
-Do whatever you want with it, eventually.
+[MIT License](LICENSE) — do whatever you want with it, eventually.
